@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-10-26T17:03:03.802992+00:00",
+ "actualizado": "2026-11-02T20:33:39.322573+00:00",
  "fuentes": [
   {
    "equipo": "boca",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "boca-juniors",
    "respondio": true,
-   "encontrados": 5
+   "encontrados": 3
   },
   {
    "equipo": "miami",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "inter-miami-cf",
    "respondio": true,
-   "encontrados": 3
+   "encontrados": 2
   },
   {
    "equipo": "barca",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "fc-barcelona",
    "respondio": true,
-   "encontrados": 30
+   "encontrados": 29
   },
   {
    "equipo": "lda",
@@ -32,58 +32,13 @@
  ],
  "partidos": [
   {
-   "equipo": "boca",
-   "fecha": "2026-10-25",
-   "hora": "14:00",
-   "rival": "Independiente",
-   "torneo": "Partido de Boca",
-   "local": false,
-   "sede": ""
-  },
-  {
-   "equipo": "barca",
-   "fecha": "2026-10-25",
-   "hora": "14:00",
-   "rival": "Real Madrid",
-   "torneo": "Partido del Barcelona",
-   "local": true,
-   "sede": "Spotify Camp Nou"
-  },
-  {
    "equipo": "lda",
-   "fecha": "2026-10-25",
-   "hora": "18:00",
-   "rival": "Pérez Zeledón",
-   "torneo": "Primera División",
-   "local": true,
-   "sede": "Alejandro Morera Soto"
-  },
-  {
-   "equipo": "miami",
-   "fecha": "2026-10-28",
-   "hora": "17:30",
-   "rival": "FC Cincinnati",
-   "torneo": "Partido de Inter Miami",
-   "local": true,
-   "sede": "Nu"
-  },
-  {
-   "equipo": "barca",
-   "fecha": "2026-10-31",
-   "hora": "14:00",
-   "rival": "Deportivo Alavés",
-   "torneo": "Partido del Barcelona",
-   "local": true,
-   "sede": "Spotify Camp Nou"
-  },
-  {
-   "equipo": "boca",
    "fecha": "2026-11-01",
-   "hora": "12:00",
-   "rival": "River Plate",
-   "torneo": "Partido de Boca",
-   "local": true,
-   "sede": ""
+   "hora": "16:00",
+   "rival": "Saprissa",
+   "torneo": "Primera División",
+   "local": false,
+   "sede": "Estadio Ricardo Saprissa"
   },
   {
    "equipo": "miami",
@@ -141,8 +96,8 @@
   },
   {
    "equipo": "boca",
-   "fecha": "2026-11-20",
-   "hora": "18:00",
+   "fecha": "2026-11-21",
+   "hora": "16:30",
    "rival": "Atlético Mineiro",
    "torneo": "Partido de Boca",
    "local": false,
@@ -381,6 +336,15 @@
    "torneo": "Partido del Barcelona",
    "local": false,
    "sede": "Balaidos"
+  },
+  {
+   "equipo": "barca",
+   "fecha": "2027-05-02",
+   "hora": "12:00",
+   "rival": "CA Osasuna",
+   "torneo": "Partido del Barcelona",
+   "local": true,
+   "sede": "Spotify Camp Nou"
   }
  ]
 }
