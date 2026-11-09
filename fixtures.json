@@ -1,90 +1,36 @@
 {
- "actualizado": "2026-11-02T20:33:39.322573+00:00",
+ "actualizado": "2026-11-09T21:10:31.199405+00:00",
  "fuentes": [
   {
    "equipo": "boca",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "boca-juniors",
    "respondio": true,
-   "encontrados": 3
+   "encontrados": 2
   },
   {
    "equipo": "miami",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "inter-miami-cf",
-   "respondio": true,
-   "encontrados": 2
+   "respondio": false,
+   "encontrados": 0
   },
   {
    "equipo": "barca",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "fc-barcelona",
    "respondio": true,
-   "encontrados": 29
+   "encontrados": 28
   },
   {
    "equipo": "lda",
    "torneo": "ESPN (Costa Rica y Concacaf)",
    "code": "espn",
-   "respondio": true,
-   "encontrados": 1
+   "respondio": false,
+   "encontrados": 0
   }
  ],
  "partidos": [
-  {
-   "equipo": "lda",
-   "fecha": "2026-11-01",
-   "hora": "16:00",
-   "rival": "Saprissa",
-   "torneo": "Primera División",
-   "local": false,
-   "sede": "Estadio Ricardo Saprissa"
-  },
-  {
-   "equipo": "miami",
-   "fecha": "2026-11-01",
-   "hora": "18:00",
-   "rival": "New England Revolution",
-   "torneo": "Partido de Inter Miami",
-   "local": false,
-   "sede": "Gillette"
-  },
-  {
-   "equipo": "barca",
-   "fecha": "2026-11-03",
-   "hora": "14:00",
-   "rival": "Aston Villa [CL]",
-   "torneo": "Partido del Barcelona",
-   "local": true,
-   "sede": "Spotify Camp Nou"
-  },
-  {
-   "equipo": "miami",
-   "fecha": "2026-11-07",
-   "hora": "15:00",
-   "rival": "Charlotte FC",
-   "torneo": "Partido de Inter Miami",
-   "local": true,
-   "sede": "Nu"
-  },
-  {
-   "equipo": "boca",
-   "fecha": "2026-11-07",
-   "hora": "18:00",
-   "rival": "Defensa y Justicia",
-   "torneo": "Partido de Boca",
-   "local": true,
-   "sede": ""
-  },
-  {
-   "equipo": "barca",
-   "fecha": "2026-11-08",
-   "hora": "14:00",
-   "rival": "Atlético Madrid",
-   "torneo": "Partido del Barcelona",
-   "local": false,
-   "sede": "Riyadh Air Metropolitano"
-  },
   {
    "equipo": "boca",
    "fecha": "2026-11-14",
@@ -124,11 +70,20 @@
   {
    "equipo": "barca",
    "fecha": "2026-11-29",
-   "hora": "14:00",
+   "hora": "09:15",
    "rival": "RC Deportivo",
    "torneo": "Partido del Barcelona",
    "local": false,
    "sede": "Riazor"
+  },
+  {
+   "equipo": "barca",
+   "fecha": "2026-12-02",
+   "hora": "14:30",
+   "rival": "Atlético Madrid",
+   "torneo": "Partido del Barcelona",
+   "local": true,
+   "sede": "Spotify Camp Nou"
   },
   {
    "equipo": "barca",
@@ -240,15 +195,6 @@
   },
   {
    "equipo": "barca",
-   "fecha": "2027-02-07",
-   "hora": "14:00",
-   "rival": "Atlético Madrid",
-   "torneo": "Partido del Barcelona",
-   "local": true,
-   "sede": "Spotify Camp Nou"
-  },
-  {
-   "equipo": "barca",
    "fecha": "2027-02-14",
    "hora": "14:00",
    "rival": "Villarreal",
@@ -345,6 +291,15 @@
    "torneo": "Partido del Barcelona",
    "local": true,
    "sede": "Spotify Camp Nou"
+  },
+  {
+   "equipo": "barca",
+   "fecha": "2027-05-09",
+   "hora": "12:00",
+   "rival": "Real Madrid",
+   "torneo": "Partido del Barcelona",
+   "local": false,
+   "sede": "Santiago Bernabéu"
   }
  ]
 }
