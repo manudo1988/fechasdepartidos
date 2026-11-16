@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-11-09T21:10:31.199405+00:00",
+ "actualizado": "2026-11-16T20:43:08.356207+00:00",
  "fuentes": [
   {
    "equipo": "boca",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "boca-juniors",
    "respondio": true,
-   "encontrados": 2
+   "encontrados": 3
   },
   {
    "equipo": "miami",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "inter-miami-cf",
-   "respondio": false,
-   "encontrados": 0
+   "respondio": true,
+   "encontrados": 3
   },
   {
    "equipo": "barca",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "fc-barcelona",
    "respondio": true,
-   "encontrados": 28
+   "encontrados": 29
   },
   {
    "equipo": "lda",
@@ -33,21 +33,21 @@
  "partidos": [
   {
    "equipo": "boca",
-   "fecha": "2026-11-14",
-   "hora": "16:00",
-   "rival": "Banfield",
-   "torneo": "Partido de Boca",
-   "local": false,
-   "sede": ""
-  },
-  {
-   "equipo": "boca",
    "fecha": "2026-11-21",
    "hora": "16:30",
    "rival": "Atlético Mineiro",
    "torneo": "Partido de Boca",
    "local": false,
    "sede": "Metropolitano Roberto Meléndez"
+  },
+  {
+   "equipo": "miami",
+   "fecha": "2026-11-21",
+   "hora": "17:00",
+   "rival": "Columbus Crew",
+   "torneo": "Partido de Inter Miami",
+   "local": true,
+   "sede": "Nu"
   },
   {
    "equipo": "barca",
@@ -68,6 +68,24 @@
    "sede": "Baku Olympic"
   },
   {
+   "equipo": "boca",
+   "fecha": "2026-11-25",
+   "hora": "18:00",
+   "rival": "Independiente Rivadavia",
+   "torneo": "Partido de Boca",
+   "local": true,
+   "sede": ""
+  },
+  {
+   "equipo": "miami",
+   "fecha": "2026-11-27",
+   "hora": "19:00",
+   "rival": "Columbus Crew",
+   "torneo": "Partido de Inter Miami",
+   "local": false,
+   "sede": "ScottsMiracle-Gro Field"
+  },
+  {
    "equipo": "barca",
    "fecha": "2026-11-29",
    "hora": "09:15",
@@ -75,6 +93,24 @@
    "torneo": "Partido del Barcelona",
    "local": false,
    "sede": "Riazor"
+  },
+  {
+   "equipo": "boca",
+   "fecha": "2026-12-01",
+   "hora": "18:00",
+   "rival": "Platense [CA]",
+   "torneo": "Partido de Boca",
+   "local": true,
+   "sede": ""
+  },
+  {
+   "equipo": "miami",
+   "fecha": "2026-12-01",
+   "hora": "18:00",
+   "rival": "Columbus Crew",
+   "torneo": "Partido de Inter Miami",
+   "local": true,
+   "sede": "Nu"
   },
   {
    "equipo": "barca",
@@ -300,6 +336,15 @@
    "torneo": "Partido del Barcelona",
    "local": false,
    "sede": "Santiago Bernabéu"
+  },
+  {
+   "equipo": "barca",
+   "fecha": "2027-05-16",
+   "hora": "12:00",
+   "rival": "Real Sociedad",
+   "torneo": "Partido del Barcelona",
+   "local": false,
+   "sede": "Reale Arena"
   }
  ]
 }
