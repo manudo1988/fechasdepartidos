@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-11-23T22:17:49.321621+00:00",
+ "actualizado": "2026-11-30T23:47:58.759568+00:00",
  "fuentes": [
   {
    "equipo": "boca",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "boca-juniors",
    "respondio": true,
-   "encontrados": 2
+   "encontrados": 1
   },
   {
    "equipo": "miami",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "inter-miami-cf",
    "respondio": true,
-   "encontrados": 3
+   "encontrados": 2
   },
   {
    "equipo": "barca",
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "fc-barcelona",
    "respondio": true,
-   "encontrados": 29
+   "encontrados": 28
   },
   {
    "equipo": "lda",
@@ -33,57 +33,21 @@
  "partidos": [
   {
    "equipo": "barca",
-   "fecha": "2026-11-25",
-   "hora": "11:45",
-   "rival": "Sabah",
-   "torneo": "Partido del Barcelona",
-   "local": false,
-   "sede": "Baku Olympic"
-  },
-  {
-   "equipo": "boca",
-   "fecha": "2026-11-25",
-   "hora": "18:00",
-   "rival": "Independiente Rivadavia",
-   "torneo": "Partido de Boca",
-   "local": true,
-   "sede": ""
-  },
-  {
-   "equipo": "miami",
-   "fecha": "2026-11-27",
-   "hora": "19:00",
-   "rival": "Columbus Crew",
-   "torneo": "Partido de Inter Miami",
-   "local": false,
-   "sede": "ScottsMiracle-Gro Field"
-  },
-  {
-   "equipo": "barca",
-   "fecha": "2026-11-29",
-   "hora": "09:15",
-   "rival": "RC Deportivo",
-   "torneo": "Partido del Barcelona",
-   "local": false,
-   "sede": "Riazor"
-  },
-  {
-   "equipo": "boca",
-   "fecha": "2026-12-01",
-   "hora": "18:00",
-   "rival": "Platense [CA]",
-   "torneo": "Partido de Boca",
-   "local": true,
-   "sede": ""
-  },
-  {
-   "equipo": "barca",
    "fecha": "2026-12-02",
    "hora": "14:30",
    "rival": "Atlético Madrid",
    "torneo": "Partido del Barcelona",
    "local": true,
    "sede": "Spotify Camp Nou"
+  },
+  {
+   "equipo": "boca",
+   "fecha": "2026-12-02",
+   "hora": "17:00",
+   "rival": "Platense [CA]",
+   "torneo": "Partido de Boca",
+   "local": true,
+   "sede": ""
   },
   {
    "equipo": "miami",
@@ -114,8 +78,8 @@
   },
   {
    "equipo": "barca",
-   "fecha": "2026-12-13",
-   "hora": "14:00",
+   "fecha": "2026-12-12",
+   "hora": "11:30",
    "rival": "Malaga",
    "torneo": "Partido del Barcelona",
    "local": false,
@@ -336,6 +300,15 @@
    "torneo": "Partido del Barcelona",
    "local": true,
    "sede": "Spotify Camp Nou"
+  },
+  {
+   "equipo": "barca",
+   "fecha": "2027-05-30",
+   "hora": "12:00",
+   "rival": "Getafe",
+   "torneo": "Partido del Barcelona",
+   "local": false,
+   "sede": "Estadio Coliseum"
   }
  ]
 }
