@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T08:05:54.783346+00:00",
+ "actualizado": "2026-12-21T19:59:06.064037+00:00",
  "fuentes": [
   {
    "equipo": "boca",
@@ -20,7 +20,7 @@
    "torneo": "Fixtur.es (todas sus competencias)",
    "code": "fc-barcelona",
    "respondio": true,
-   "encontrados": 25
+   "encontrados": 24
   },
   {
    "equipo": "lda",
@@ -33,30 +33,21 @@
  "partidos": [
   {
    "equipo": "barca",
-   "fecha": "2026-12-15",
-   "hora": "14:00",
-   "rival": "Real Zaragoza",
-   "torneo": "Partido del Barcelona",
-   "local": false,
-   "sede": ""
-  },
-  {
-   "equipo": "barca",
-   "fecha": "2026-12-19",
-   "hora": "14:00",
-   "rival": "Real Sociedad",
-   "torneo": "Partido del Barcelona",
-   "local": true,
-   "sede": "Spotify Camp Nou"
-  },
-  {
-   "equipo": "barca",
    "fecha": "2027-01-02",
    "hora": "14:00",
    "rival": "Espanyol",
    "torneo": "Partido del Barcelona",
    "local": false,
    "sede": "RCDE"
+  },
+  {
+   "equipo": "barca",
+   "fecha": "2027-01-05",
+   "hora": "18:00",
+   "rival": "Real Sporting de Gijon",
+   "torneo": "Partido del Barcelona",
+   "local": false,
+   "sede": ""
   },
   {
    "equipo": "barca",
