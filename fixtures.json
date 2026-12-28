@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T19:59:06.064037+00:00",
+ "actualizado": "2026-12-28T21:14:36.718544+00:00",
  "fuentes": [
   {
    "equipo": "boca",
@@ -42,8 +42,8 @@
   },
   {
    "equipo": "barca",
-   "fecha": "2027-01-05",
-   "hora": "18:00",
+   "fecha": "2027-01-07",
+   "hora": "14:00",
    "rival": "Real Sporting de Gijon",
    "torneo": "Partido del Barcelona",
    "local": false,
